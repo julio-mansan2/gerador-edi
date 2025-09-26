@@ -1,9 +1,8 @@
 let form = document.querySelector('.cadastro');
 let produtos = [], qtdTotal = 0, valorTotal = 0;
 
-// Captura o submit do formulário
 form.addEventListener("submit", function (e) {
-    e.preventDefault(); // evita recarregar a página
+    e.preventDefault();
     gerarNota();
 });
 
@@ -70,7 +69,6 @@ function adicionarItem() {
     li.textContent = valor;
     preview.appendChild(li);
 
-    // limpa inputs do item
     qtd.value = "";
     desc.value = "";
     val.value = "";
