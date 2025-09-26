@@ -1,0 +1,106 @@
+/* Fonte e reset */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #2d89ef;
+    color: #fff;
+    text-align: center;
+    padding: 1.2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+/* Container principal */
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Seções do formulário */
+form h2 {
+    margin-top: 1.5rem;
+    color: #2d89ef;
+    font-size: 1.3rem;
+    border-bottom: 2px solid #e5e5e5;
+    padding-bottom: .3rem;
+}
+
+/* Labels e inputs */
+label {
+    display: block;
+    margin: 0.6rem 0 0.2rem;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+input, select {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: #2d89ef;
+    outline: none;
+    box-shadow: 0 0 4px rgba(45,137,239,0.3);
+}
+
+/* Botões */
+button {
+    margin-top: 1rem;
+    padding: 0.8rem 1.2rem;
+    background: #2d89ef;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.25s;
+}
+
+button:hover {
+    background: #1b5fbb;
+}
+
+/* Prévia */
+.produtosNota ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 0.6rem;
+}
+
+.produtosNota li {
+    background: #f0f3f7;
+    padding: 0.5rem;
+    border-radius: 6px;
+    margin-bottom: 0.4rem;
+    font-family: monospace;
+}
+
+/* Resultado EDI */
+.ediGerado {
+    margin-top: 2rem;
+    padding: 1rem;
+    background: #f9f9f9;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-family: monospace;
+    white-space: pre-wrap;
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de EDI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Gerador de EDI 850 SYSTEMPA</h1>
+    </header>
+    <main>
+        <form class="cadastro ativa">
+            <div class="dadosNota">
+                <h2>Dados da nota</h2>
+
+                <label for="date">Data: </label>
+                <input type="date" name="date" id="date" value="2025-09-18" required>
+
+                <label for="tipoNota">Escolha o tipo da nota: </label>
+                <select name="tipoNota" id="tipoNota" required>
+                    <option value="5400">5400 (Venda)</option>
+                    <option value="5700">5700 (Compra)</option>
+                </select>
+                <br>
+
+                <label for="numeroNota">Digite o número da nota: </label>
+                <input type="number" value="0000" name="numeroNota" id="numeroNota" step="any" required>
+                <br>
+            </div>
+
+            <div class="dadosCliente">
+                <h2>Dados do Cliente </h2>
+                <div>
+                    <label for="nomeCliente">Nome do cliente: </label>
+                    <input type="text" id="nomeCliente" name="nomeCliente" required><br>
+                </div>
+                <div>
+                    <label for="enderecoCliente">Endereço do cliente: </label>
+                    <input type="text" id="enderecoCliente" name="enderecoEmissor" required><br>
+                </div>
+                <div>
+                    <label for="cidadeCliente">Cidade do cliente: </label>
+                    <input type="text" id="cidadeCliente" name="cidadeEmissor" required><br>
+                </div>
+                <div>
+                    <label for="telefoneCliente">Telefone do cliente: </label>
+                    <input type="tel" id="telefoneCliente" name="telefoneCliente" placeholder="55999999999"
+                        pattern="([0-9]){2}[0-9]{9}" required><br>
+                </div>
+                <div>
+                    <label for="cnpjCliente">CNPJ/CPF do cliente: </label>
+                    <input type="number" id="cnpjCliente" name="cnpjCliente" step="any" required><br>
+                </div>
+            </div>
+
+            <div class="produtosNota">
+                <h2>Itens: </h2>
+
+                <label>Quantidade: </label>
+                <input type="number" id="qtd" min="1" step="any"><br>
+
+                <label>Descrição: </label>
+                <input type="text" id="desc"><br>
+
+                <label>Valor Unitário: </label>
+                <input type="number" id="val" step="any" min="0"><br><br>
+
+                <button type="button" onclick="adicionarItem()">Adicionar</button>
+
+                <h3>Prévia: </h3>
+                <ul id="preview"></ul>
+            </div>
+
+            <button type="submit">Gerar nota</button>
+        </form>
+
+        <div class="ediGerado"></div>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
